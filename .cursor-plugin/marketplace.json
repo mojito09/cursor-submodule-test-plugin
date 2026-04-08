@@ -1,0 +1,15 @@
+{
+  "name": "submodule-test-marketplace",
+  "owner": {
+    "name": "Test User"
+  },
+  "description": "Test marketplace for submodule reproduction",
+  "plugins": [
+    {
+      "name": "submodule-test-plugin",
+      "displayName": "Submodule Test Plugin",
+      "source": ".",
+      "description": "A test plugin that includes a git submodule"
+    }
+  ]
+}

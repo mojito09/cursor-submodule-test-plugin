@@ -1,0 +1,9 @@
+{
+  "name": "submodule-test-plugin",
+  "displayName": "Submodule Test Plugin",
+  "description": "Test plugin with git submodule for reproduction",
+  "version": "1.0.0",
+  "author": {
+    "name": "Test User"
+  }
+}
